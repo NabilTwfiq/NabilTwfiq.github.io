@@ -1,8 +1,1 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "com.nabiltwfiq.games",
-    "sha256_cert_fingerprints": ["52:87:F1:2B:99:89:34:DD:A4:45:5C:49:8C:3D:63:84:51:A6:D9:C1:2D:13:5E:37:DF:57:A6:20:B6:79:EF:AA"]
-  }
-}]
+[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"com.nabiltwfiq.games","sha256_cert_fingerprints":["52:87:F1:2B:99:89:34:DD:A4:45:5C:49:8C:3D:63:84:51:A6:D9:C1:2D:13:5E:37:DF:57:A6:20:B6:79:EF:AA","FF:DD:06:1E:0C:79:43:A3:1B:0B:B4:E3:B9:B0:B0:D6:B6:54:E2:94:C4:A4:44:DB:3F:2D:F2:05:C1:18:26:47"]}}]
