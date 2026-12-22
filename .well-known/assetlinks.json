@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.nabiltwfiq.games",
+    "sha256_cert_fingerprints": ["52:87:F1:2B:99:89:34:DD:A4:45:5C:49:8C:3D:63:84:51:A6:D9:C1:2D:13:5E:37:DF:57:A6:20:B6:79:EF:AA"]
+  }
+}]
